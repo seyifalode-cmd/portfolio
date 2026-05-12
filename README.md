@@ -19,6 +19,17 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
+### [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook)
+> End-to-end cloud incident response playbook — Wiz Toxic Combination detection (S3 exposure + Log4Shell + IAM privilege escalation) with Palo Alto Cortex XDR automated containment on AWS
+
+- Detected a 9.8/10 CRITICAL Toxic Combination: public S3 bucket + CVE-2021-44228 (Log4Shell) + AdministratorAccess IAM role
+- Mapped full attack path from public internet to AWS account compromise using MITRE ATT&CK Cloud Matrix
+- Documented 5-phase IR procedure: Detection → Containment (T+9 min) → Investigation → Eradication → Recovery
+- Confirmed near-miss: no data exfiltration completed — 847,000 customer records protected
+- **Stack:** Wiz CNAPP · Palo Alto Cortex XDR · XSOAR · AWS · MITRE ATT&CK Cloud · CIS AWS Benchmark
+
+---
+
 ### [splunk-soc-monitoring-lab](https://github.com/seyifalode-cmd/splunk-soc-monitoring-lab)
 > End-to-end SOC monitoring environment built in Splunk with detection rules and dashboards
 
