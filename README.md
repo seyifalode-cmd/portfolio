@@ -19,6 +19,18 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
+### [azure-cloud-security-lab](https://github.com/seyifalode-cmd/azure-cloud-security-lab)
+> Hands-on Azure security lab — 7 completed labs covering Entra ID, RBAC, Key Vault, Defender for Cloud, Microsoft Sentinel, VNet/NSG, and Azure Monitor with KQL, all performed live in a real Azure environment
+
+- Provisioned users with least-privilege roles via Microsoft Entra ID; implemented RBAC at scale with security groups
+- Deployed Azure Key Vault with RBAC data plane separation and Soft Delete for regulated environments
+- Configured Microsoft Sentinel SIEM with 7 data connectors and wrote KQL queries for brute force and unauthorized user creation detection
+- Built automated Azure Monitor alert pipeline — live end-to-end test confirmed detection firing within 5 minutes
+- Reviewed CSPM posture and regulatory compliance (PCI-DSS, ISO 27001, NIST, SOC 2) in Defender for Cloud
+- **Stack:** Microsoft Entra ID · Azure RBAC · Key Vault · Defender for Cloud · Microsoft Sentinel · KQL · VNet · NSG · Azure Monitor
+
+---
+
 ### [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook)
 > End-to-end cloud incident response playbook — Wiz Toxic Combination detection (S3 exposure + Log4Shell + IAM privilege escalation) with Palo Alto Cortex XDR automated containment on AWS
 
