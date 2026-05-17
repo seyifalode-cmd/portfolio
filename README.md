@@ -8,6 +8,17 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ## Security & Threat Detection
 
+### [k8s-container-security-pipeline](https://github.com/seyifalode-cmd/k8s-container-security-pipeline)
+> Three-layer Kubernetes container security pipeline — Trivy image scanning + OPA Gatekeeper admission control + Falco runtime threat detection, built from scratch on a local Minikube cluster
+
+- Wrote OPA Gatekeeper ConstraintTemplate in Rego to enforce a no-root policy — blocked a deliberately misconfigured pod at the admission webhook before it was ever scheduled
+- Ran Trivy against the nginx image and surfaced 233 vulnerabilities including 3 CRITICAL CVEs embedded in the Debian base OS packages
+- Deployed Falco via Helm with the modern eBPF driver — triggered a live shell-spawn alert in under 3 seconds with full pod and namespace forensic metadata
+- Tested all three layers end-to-end with real terminal evidence and documented every result
+- **Stack:** Trivy · OPA Gatekeeper · Falco · Helm · Minikube · kubectl · Rego · CIS Kubernetes Benchmark · NIST SP 800-190 · MITRE ATT&CK
+
+---
+
 ### [crowdstrike-threat-hunt-portfolio](https://github.com/seyifalode-cmd/crowdstrike-threat-hunt-portfolio)
 > Hypothesis-driven threat hunt against SCATTERED SPIDER (Octo Tempest) using CrowdStrike Falcon CQL
 
@@ -260,7 +271,7 @@ This repo is the full index of my engineering projects, organised by discipline.
 | Domain | Technologies |
 |--------|-------------|
 | Cloud | AWS · Azure |
-| Security | CrowdStrike Falcon · Splunk · MITRE ATT&CK · Azure Key Vault |
+| Security | CrowdStrike Falcon · Splunk · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
 | IaC | Terraform · Ansible |
 | Containers | Docker · Docker Compose · Docker Swarm |
 | Orchestration | Kubernetes |
