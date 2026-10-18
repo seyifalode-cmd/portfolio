@@ -1,12 +1,100 @@
 # Cloud & Cybersecurity Engineering Portfolio
 
-**Shaymill** · Cloud & Cybersecurity Engineer
+**Oluwaseyi Michael Falode** · Cloud & Cybersecurity Engineer · Toronto, ON · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651)
 
 This repo is the full index of my engineering projects, organised by discipline. Each project is hands-on and reflects real-world infrastructure, security, and DevOps challenges — not tutorials.
 
 ---
 
+## SOC Investigation & Incident Triage
+
+### [soc-identity-investigation-lab](https://github.com/seyifalode-cmd/soc-identity-investigation-lab)
+> Suspicious login to verified recovery — KQL investigation, Jira case ownership, Python detection and verified containment
+
+- Reconstructed a failed-then-successful login sequence and the follow-on application activity with KQL in Azure Data Explorer
+- Documented the case in Jira with a linked follow-up and explicit unknowns (actor identity, password source, exposure scope)
+- Built a sequence-based detector (three distinct failures before success within five minutes) — 10/10 test scenarios passed
+- Replayed events through an alert worker: one alert despite duplicate delivery; containment verified (401/403) and recovery verified (200)
+- **Stack:** KQL · Azure Data Explorer · Jira · Python (standard library) · Incident Response
+
+---
+
+### [soc-endpoint-investigation-lab](https://github.com/seyifalode-cmd/soc-endpoint-investigation-lab)
+> Windows 11 endpoint investigation with Sysmon, PowerShell and Sigma
+
+- Instrumented a Windows 11 ARM VM with Sysmon and investigated Event IDs 1, 3, 11 and 22 (process, network, file, DNS)
+- Reconstructed process lineage, found and repaired a file-telemetry collection gap, and built scoped timelines in PowerShell
+- Designed three experimental Sigma rules mapped to T1033, T1016 and T1059.001, checked against 24 synthetic test cases
+- **Stack:** Sysmon · PowerShell · Get-WinEvent · Sigma · MITRE ATT&CK · UTM
+
+---
+
+### [azure-activity-sentinel-detection-lab](https://github.com/seyifalode-cmd/azure-activity-sentinel-detection-lab)
+> Microsoft Sentinel detection and incident triage on Azure Activity Logs
+
+- Verified data coverage, then hunted successful resource-tag writes and reconstructed the operation timeline with KQL
+- Deployed an hourly scheduled analytics rule; two alerts became two incidents, each reviewed and closed as benign positive with written rationale
+- Published an 8-query KQL library, clearly separating tested queries from proposed detections
+- **Stack:** Microsoft Sentinel · Azure Activity Logs · Log Analytics · KQL
+
+---
+
 ## Security & Threat Detection
+
+### [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab)
+> Detection engineering lab around a malware-free, identity-focused intrusion
+
+- Generated 51,225 labelled synthetic log events across web, cloud identity and cloud control-plane sources
+- Built 4 behavioural detections in 3 structural shapes (correlation, single-event, threshold) — 4/4 detected, 0 false positives
+- Added a threat actor profile, two IR playbooks and a human-in-the-loop AI triage validation exercise
+- **Stack:** Python (standard library) · MITRE ATT&CK · Detection Engineering
+
+---
+
+### [aws-guardduty-threat-detection-pipeline](https://github.com/seyifalode-cmd/aws-guardduty-threat-detection-pipeline)
+> AWS-native threat detection and automated response pipeline
+
+- GuardDuty → EventBridge → SNS + Lambda → CloudTrail + S3 → CloudWatch, built from scratch
+- Automated EC2 isolation on HIGH-severity findings with least-privilege IAM
+- **Stack:** GuardDuty · EventBridge · SNS · Lambda · CloudTrail · S3 · CloudWatch · IAM
+
+---
+
+### [sigma-detection-rules](https://github.com/seyifalode-cmd/sigma-detection-rules)
+> 15 MITRE ATT&CK-mapped Sigma rules with Splunk, Sentinel and Elastic translations
+
+- Rules span credential access, initial access, lateral movement, exfiltration, persistence, defense evasion and impact
+- Every push is validated in GitHub Actions (required fields, unique UUIDs, ATT&CK tags, all three translations present)
+- **Stack:** Sigma · Splunk SPL · Sentinel KQL · Elastic · GitHub Actions
+
+---
+
+### [soar-playbooks](https://github.com/seyifalode-cmd/soar-playbooks)
+> Vendor-neutral SOAR playbooks with Python enrichment and human approval gates
+
+- Phishing, suspicious login, malware/endpoint isolation and cloud misconfiguration playbooks with flow diagrams
+- VirusTotal, MISP and IP geolocation enrichment scripts
+- **Stack:** SOAR · Python · MITRE ATT&CK
+
+---
+
+### [entra-conditional-access-lab](https://github.com/seyifalode-cmd/entra-conditional-access-lab)
+> Zero Trust identity framework on Microsoft Entra ID Premium P2
+
+- 5 Conditional Access policies (MFA, geo-blocking, compliant device, privileged access, vendor restriction)
+- Graph API JSON, PowerShell deployment scripts and What If validation
+- **Stack:** Microsoft Entra ID · Conditional Access · Intune · Microsoft Graph · PowerShell
+
+---
+
+### [process-injection-detection-lab](https://github.com/seyifalode-cmd/process-injection-detection-lab)
+> Defender's view of Windows process injection (T1055)
+
+- Narrow Sysmon config (Event IDs 1, 7, 8, 10) and SPL/KQL detections with an explicit allowlist and limitations
+- **Status:** write-up and detections complete; VM validation pending
+- **Stack:** Sysinternals · Sysmon · Splunk SPL · KQL · MITRE ATT&CK
+
+---
 
 ### [k8s-container-security-pipeline](https://github.com/seyifalode-cmd/k8s-container-security-pipeline)
 > Three-layer Kubernetes container security pipeline — Trivy image scanning + OPA Gatekeeper admission control + Falco runtime threat detection, built from scratch on a local Minikube cluster
@@ -54,16 +142,20 @@ This repo is the full index of my engineering projects, organised by discipline.
 ---
 
 ### [splunk-soc-monitoring-lab](https://github.com/seyifalode-cmd/splunk-soc-monitoring-lab)
-> End-to-end SOC monitoring environment built in Splunk with detection rules and dashboards
+> SOC monitoring environment in Splunk Enterprise — SPL queries, saved reports, a scheduled alert and a six-panel dashboard
 
-- **Stack:** Splunk · SOC · SIEM · Detection Engineering
+- Wrote ten SPL queries across internal and audit indexes, including burst-traffic detection
+- Built four saved reports, a weekly threshold alert and a six-panel SOC dashboard
+- **Stack:** Splunk · SPL · Dashboard Studio · SOC
 
 ---
 
 ### [azure-key-vault-lab](https://github.com/seyifalode-cmd/azure-key-vault-lab)
-> Secrets management and access policy automation using Azure Key Vault
+> Two Azure Key Vaults with contrasting access models — Vault Access Policy vs Azure RBAC
 
-- **Stack:** Azure · Key Vault · IAM · Secrets Management
+- Demonstrated purge protection, soft-delete name reservation and data-plane least privilege (Owner ≠ secret access)
+- Reproduced and fixed an RBAC access error with a scoped Key Vault Administrator assignment
+- **Stack:** Azure Key Vault · Azure RBAC · IAM · Secrets Management
 
 ---
 
@@ -148,13 +240,6 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
-### [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation)
-> Spring Boot app containerised with Docker and hardened for Kubernetes deployment
-
-- **Stack:** Spring Boot · Docker · Kubernetes · Security Hardening
-
----
-
 ### [docker-swarm-ec2-provisioner](https://github.com/seyifalode-cmd/docker-swarm-ec2-provisioner)
 > Docker Swarm cluster provisioned on EC2 with Terraform and Ansible
 
@@ -196,13 +281,6 @@ This repo is the full index of my engineering projects, organised by discipline.
 > Multi-node Jenkins master setup on EC2 supporting Java and Python builds
 
 - **Stack:** Jenkins · Terraform · Ansible · EC2 · Multi-node
-
----
-
-### [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library)
-> Reusable Jenkins Groovy shared library for generating formatted build reports
-
-- **Stack:** Jenkins · Groovy · Shared Libraries
 
 ---
 
@@ -257,6 +335,15 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
+## Lab Environment
+
+### [ubuntu-24.04-on-apple-silicon-using-utm](https://github.com/seyifalode-cmd/ubuntu-24.04-on-apple-silicon-using-utm)
+> Ubuntu 24.04 LTS (ARM) virtualized on Apple Silicon with UTM
+
+- **Stack:** UTM · Ubuntu · Linux
+
+---
+
 ## Terraform & IaC Testing
 
 ### [terratest-infrastructure](https://github.com/seyifalode-cmd/terratest-infrastructure)
@@ -271,12 +358,12 @@ This repo is the full index of my engineering projects, organised by discipline.
 | Domain | Technologies |
 |--------|-------------|
 | Cloud | AWS · Azure |
-| Security | CrowdStrike Falcon · Splunk · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
+| Security | Microsoft Sentinel · Splunk · Elastic · CrowdStrike Falcon · Sysmon · Sigma · AWS GuardDuty · Microsoft Entra ID · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
 | IaC | Terraform · Ansible |
 | Containers | Docker · Docker Compose · Docker Swarm |
 | Orchestration | Kubernetes |
-| CI/CD | Jenkins · Groovy · Python Pipelines |
-| Languages | Python · Groovy · HCL · YAML · Bash |
+| CI/CD | Jenkins · Python Pipelines |
+| Languages | Python · KQL · SPL · PowerShell · HCL · YAML · Bash |
 
 ---
 
