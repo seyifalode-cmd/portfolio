@@ -1,8 +1,8 @@
-# Cloud & Cybersecurity Engineering Portfolio
+# Cybersecurity & Cloud Security Portfolio
 
-**Oluwaseyi Michael Falode** · Cloud & Cybersecurity Engineer · Toronto, ON · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651)
+**Oluwaseyi Michael Falode** · Cybersecurity Engineer · SOC · Detection Engineering · Incident Response · Cloud Security · Toronto, ON · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651)
 
-This repo is the full index of my engineering projects, organised by discipline. Each project is hands-on and reflects real-world infrastructure, security, and DevOps challenges — not tutorials.
+This repo is the full index of my projects, led by SOC investigation, detection engineering, incident response and cloud security on AWS and Azure. Infrastructure and DevOps projects that underpin that work are grouped at the end. Every project is hands-on, not a tutorial.
 
 ---
 
@@ -51,7 +51,7 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
-## Security & Threat Detection
+## Detection Engineering & Cloud Security
 
 ### [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab)
 > Detection engineering lab around a malware-free, identity-focused intrusion
@@ -171,208 +171,212 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ---
 
-## Cloud Infrastructure — AWS & Azure
+## Infrastructure & DevOps Foundations
 
-### [disaster-recovery-strategy-aws](https://github.com/seyifalode-cmd/disaster-recovery-strategy-aws)
+Projects that built the cloud, container and automation skills my security work relies on.
+
+### Cloud Infrastructure — AWS & Azure
+
+#### [disaster-recovery-strategy-aws](https://github.com/seyifalode-cmd/disaster-recovery-strategy-aws)
 > Multi-region AWS DR architecture with RTO/RPO targets and automated failover
 
 - **Stack:** AWS · Route 53 · RDS · S3 · Auto Scaling
 
 ---
 
-### [aws-serverless-web-lambda](https://github.com/seyifalode-cmd/aws-serverless-web-lambda)
+#### [aws-serverless-web-lambda](https://github.com/seyifalode-cmd/aws-serverless-web-lambda)
 > Serverless web application deployed on AWS Lambda with API Gateway
 
 - **Stack:** AWS Lambda · API Gateway · S3 · CloudFormation
 
 ---
 
-### [aws-terraform-ec2-iac](https://github.com/seyifalode-cmd/aws-terraform-ec2-iac)
+#### [aws-terraform-ec2-iac](https://github.com/seyifalode-cmd/aws-terraform-ec2-iac)
 > EC2 infrastructure provisioned end-to-end with Terraform IaC
 
 - **Stack:** AWS EC2 · Terraform · IaC
 
 ---
 
-### [load-balanced-autoscaling-webservers](https://github.com/seyifalode-cmd/load-balanced-autoscaling-webservers)
+#### [load-balanced-autoscaling-webservers](https://github.com/seyifalode-cmd/load-balanced-autoscaling-webservers)
 > AWS ALB + Auto Scaling Group of web servers provisioned with Terraform
 
 - **Stack:** AWS ALB · Auto Scaling · Terraform · EC2
 
 ---
 
-### [terraform-remote-state-s3](https://github.com/seyifalode-cmd/terraform-remote-state-s3)
+#### [terraform-remote-state-s3](https://github.com/seyifalode-cmd/terraform-remote-state-s3)
 > Remote Terraform state management stored in AWS S3 with locking
 
 - **Stack:** Terraform · AWS S3 · DynamoDB
 
 ---
 
-### [modular-webserver-infrastructure](https://github.com/seyifalode-cmd/modular-webserver-infrastructure)
+#### [modular-webserver-infrastructure](https://github.com/seyifalode-cmd/modular-webserver-infrastructure)
 > Modular Terraform configuration for network and compute web infrastructure
 
 - **Stack:** Terraform · AWS VPC · EC2 · Modules
 
 ---
 
-### [python-appserver-provisioner](https://github.com/seyifalode-cmd/python-appserver-provisioner)
+#### [python-appserver-provisioner](https://github.com/seyifalode-cmd/python-appserver-provisioner)
 > Terraform + Ansible to provision EC2 and configure it as a Python application server
 
 - **Stack:** Terraform · Ansible · AWS EC2 · Python
 
 ---
 
-## Kubernetes & Containers
+### Kubernetes & Containers
 
-### [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation)
+#### [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation)
 > Spring Boot API with a hardened container image (JRE-only base, non-root user) deployed to Kubernetes behind a LoadBalancer
 
 - **Stack:** Kubernetes · Docker · Spring Boot · Maven · Container Security
 
 ---
 
-### [kubernetes-rolling-deployment-demo](https://github.com/seyifalode-cmd/kubernetes-rolling-deployment-demo)
+#### [kubernetes-rolling-deployment-demo](https://github.com/seyifalode-cmd/kubernetes-rolling-deployment-demo)
 > Zero-downtime rolling deployments on Kubernetes with health checks and rollback
 
 - **Stack:** Kubernetes · Deployments · Rolling Updates · kubectl
 
 ---
 
-### [kubernetes-core-namespaces-demo](https://github.com/seyifalode-cmd/kubernetes-core-namespaces-demo)
+#### [kubernetes-core-namespaces-demo](https://github.com/seyifalode-cmd/kubernetes-core-namespaces-demo)
 > Kubernetes namespace architecture and resource isolation patterns
 
 - **Stack:** Kubernetes · Namespaces · RBAC
 
 ---
 
-### [kubernetes-mysql-persistent-volume-demo](https://github.com/seyifalode-cmd/kubernetes-mysql-persistent-volume-demo)
+#### [kubernetes-mysql-persistent-volume-demo](https://github.com/seyifalode-cmd/kubernetes-mysql-persistent-volume-demo)
 > MySQL database running on Kubernetes with persistent volume claims
 
 - **Stack:** Kubernetes · PVC · MySQL · StatefulSets
 
 ---
 
-### [kubernetes-cluster-ec2-infrastructure](https://github.com/seyifalode-cmd/kubernetes-cluster-ec2-infrastructure)
+#### [kubernetes-cluster-ec2-infrastructure](https://github.com/seyifalode-cmd/kubernetes-cluster-ec2-infrastructure)
 > Kubernetes cluster provisioned on EC2 with Terraform — master and worker node setup
 
 - **Stack:** Kubernetes · Terraform · AWS EC2
 
 ---
 
-### [docker-swarm-ec2-provisioner](https://github.com/seyifalode-cmd/docker-swarm-ec2-provisioner)
+#### [docker-swarm-ec2-provisioner](https://github.com/seyifalode-cmd/docker-swarm-ec2-provisioner)
 > Docker Swarm cluster provisioned on EC2 with Terraform and Ansible
 
 - **Stack:** Docker Swarm · Terraform · Ansible · AWS EC2
 
 ---
 
-### [ghost-blog-docker-compose](https://github.com/seyifalode-cmd/ghost-blog-docker-compose)
+#### [ghost-blog-docker-compose](https://github.com/seyifalode-cmd/ghost-blog-docker-compose)
 > Ghost blogging platform + MySQL deployed with Docker Compose and persistent volumes
 
 - **Stack:** Docker Compose · Ghost · MySQL
 
 ---
 
-### [docker-springboot-container-build](https://github.com/seyifalode-cmd/docker-springboot-container-build)
+#### [docker-springboot-container-build](https://github.com/seyifalode-cmd/docker-springboot-container-build)
 > Spring Boot application containerised and built with Docker
 
 - **Stack:** Docker · Spring Boot · Maven
 
 ---
 
-## CI/CD & Jenkins
+### CI/CD & Jenkins
 
-### [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library)
+#### [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library)
 > Jenkins Shared Library in Groovy that prints a standardised build report in any pipeline
 
 - **Stack:** Jenkins · Groovy · Jenkins Shared Libraries
 
 ---
 
-### [jenkins-ci-cd-springboot-docker](https://github.com/seyifalode-cmd/jenkins-ci-cd-springboot-docker)
+#### [jenkins-ci-cd-springboot-docker](https://github.com/seyifalode-cmd/jenkins-ci-cd-springboot-docker)
 > Full Jenkins CI/CD pipeline for building and deploying a Spring Boot Docker application
 
 - **Stack:** Jenkins · Spring Boot · Docker · CI/CD
 
 ---
 
-### [jenkins-docker-springboot-ci](https://github.com/seyifalode-cmd/jenkins-docker-springboot-ci)
+#### [jenkins-docker-springboot-ci](https://github.com/seyifalode-cmd/jenkins-docker-springboot-ci)
 > Jenkins + Docker + Maven CI environment for Spring Boot builds on EC2
 
 - **Stack:** Jenkins · Docker · Maven · Terraform · Ansible · EC2
 
 ---
 
-### [jenkins-multi-node-infrastructure](https://github.com/seyifalode-cmd/jenkins-multi-node-infrastructure)
+#### [jenkins-multi-node-infrastructure](https://github.com/seyifalode-cmd/jenkins-multi-node-infrastructure)
 > Multi-node Jenkins master setup on EC2 supporting Java and Python builds
 
 - **Stack:** Jenkins · Terraform · Ansible · EC2 · Multi-node
 
 ---
 
-### [python-ci-cd-pipeline](https://github.com/seyifalode-cmd/python-ci-cd-pipeline)
+#### [python-ci-cd-pipeline](https://github.com/seyifalode-cmd/python-ci-cd-pipeline)
 > Jenkins + Ansible continuous delivery pipeline for Python applications
 
 - **Stack:** Jenkins · Ansible · Python · CI/CD
 
 ---
 
-## Ansible & Configuration Management
+### Ansible & Configuration Management
 
-### [ansible-control-node-provisioner](https://github.com/seyifalode-cmd/ansible-control-node-provisioner)
+#### [ansible-control-node-provisioner](https://github.com/seyifalode-cmd/ansible-control-node-provisioner)
 > Terraform provisions an EC2 instance and configures it as an Ansible control node with SSH key generation
 
 - **Stack:** Ansible · Terraform · EC2 · SSH
 
 ---
 
-### [ansible-managed-nodes-provisioner](https://github.com/seyifalode-cmd/ansible-managed-nodes-provisioner)
+#### [ansible-managed-nodes-provisioner](https://github.com/seyifalode-cmd/ansible-managed-nodes-provisioner)
 > Terraform + Ansible to provision and configure EC2 managed nodes
 
 - **Stack:** Ansible · Terraform · EC2
 
 ---
 
-### [ansible-control-node-setup](https://github.com/seyifalode-cmd/ansible-control-node-setup)
+#### [ansible-control-node-setup](https://github.com/seyifalode-cmd/ansible-control-node-setup)
 > Ansible control node configuration with SSH key generation for multi-node management
 
 - **Stack:** Ansible · SSH · EC2
 
 ---
 
-### [ansible-sandbox-ec2](https://github.com/seyifalode-cmd/ansible-sandbox-ec2)
+#### [ansible-sandbox-ec2](https://github.com/seyifalode-cmd/ansible-sandbox-ec2)
 > EC2 sandbox environment with Ansible pre-installed for automation testing
 
 - **Stack:** Ansible · Terraform · EC2
 
 ---
 
-### [mariadb-ansible-setup](https://github.com/seyifalode-cmd/mariadb-ansible-setup)
+#### [mariadb-ansible-setup](https://github.com/seyifalode-cmd/mariadb-ansible-setup)
 > Ansible playbook to install MariaDB, create databases and users, and import SQL data
 
 - **Stack:** Ansible · MariaDB · SQL
 
 ---
 
-### [httpd-static-web-deployment](https://github.com/seyifalode-cmd/httpd-static-web-deployment)
+#### [httpd-static-web-deployment](https://github.com/seyifalode-cmd/httpd-static-web-deployment)
 > Apache HTTP Server installed and static web content deployed via Ansible on EC2
 
 - **Stack:** Ansible · Apache HTTPD · EC2
 
 ---
 
-## Lab Environment
+### Lab Environment
 
-### [ubuntu-24.04-on-apple-silicon-using-utm](https://github.com/seyifalode-cmd/ubuntu-24.04-on-apple-silicon-using-utm)
+#### [ubuntu-24.04-on-apple-silicon-using-utm](https://github.com/seyifalode-cmd/ubuntu-24.04-on-apple-silicon-using-utm)
 > Ubuntu 24.04 LTS (ARM) virtualized on Apple Silicon with UTM
 
 - **Stack:** UTM · Ubuntu · Linux
 
 ---
 
-## Terraform & IaC Testing
+### Terraform & IaC Testing
 
-### [terratest-infrastructure](https://github.com/seyifalode-cmd/terratest-infrastructure)
+#### [terratest-infrastructure](https://github.com/seyifalode-cmd/terratest-infrastructure)
 > Modular Terraform infrastructure with automated testing using Terratest
 
 - **Stack:** Terraform · Terratest · Go · IaC Testing
@@ -383,13 +387,12 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 | Domain | Technologies |
 |--------|-------------|
-| Cloud | AWS · Azure |
-| Security | Microsoft Sentinel · Splunk · Cortex XSIAM · AWS CloudTrail · Elastic · CrowdStrike Falcon · Sysmon · Sigma · AWS GuardDuty · Microsoft Entra ID · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
-| IaC | Terraform · Ansible |
-| Containers | Docker · Docker Compose · Docker Swarm |
-| Orchestration | Kubernetes |
-| CI/CD | Jenkins · Python Pipelines |
-| Languages | Python · KQL · SPL · XQL · jq · PowerShell · HCL · YAML · Bash |
+| SOC & Incident Response | Alert triage · timeline reconstruction · threat hunting · containment & recovery verification · Jira case management · IR playbooks |
+| Detection & SIEM | Microsoft Sentinel · Splunk · Elastic · Palo Alto Cortex XSIAM / XDR · CrowdStrike Falcon · Sigma · MITRE ATT&CK · SOAR |
+| Cloud Security | AWS CloudTrail · GuardDuty · IAM · Microsoft Entra ID · Conditional Access · Defender for Cloud · Azure Key Vault · Wiz · Trivy · OPA Gatekeeper · Falco |
+| Endpoint | Sysmon · Sysinternals · Windows Event Logs · PowerShell |
+| Query & Scripting | KQL · SPL · XQL · jq · Python · PowerShell · Bash |
+| Infrastructure | AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins |
 
 ---
 
