@@ -8,6 +8,18 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ## SOC Investigation & Incident Triage
 
+### [aws-cloudtrail-breach-investigation](https://github.com/seyifalode-cmd/aws-cloudtrail-breach-investigation)
+> Investigating a real AWS breach for $0 — CloudTrail log analysis with the AWS CLI and jq, from raw JSON to proof of stolen credentials
+
+- Downloaded 8 real CloudTrail files (37 events) from the flaws2.cloud Defender track and built a sorted attack timeline with jq
+- Isolated the attacker's address (27 of 37 events), then pivoted from IP to identity to show a website visitor using the company's Lambda role
+- Proved credential theft: the same temporary key (`ASIA…`) used by `awslambda-worker` inside AWS and by `aws-cli` on an external Mac 102 seconds later
+- Reconstructed S3 and ECR enumeration and a second compromised role, flagged a Lambda logging gap, and wrote a response playbook mapped to MITRE ATT&CK
+- Wrote a service-role-plus-CLI detection in XQL (Cortex XSIAM) with a jq mirror — 21/21 offline validation checks passed
+- **Stack:** AWS CloudTrail · AWS CLI · jq · Bash · Cortex XSIAM XQL · MITRE ATT&CK · Incident Response
+
+---
+
 ### [soc-identity-investigation-lab](https://github.com/seyifalode-cmd/soc-identity-investigation-lab)
 > Suspicious login to verified recovery — KQL investigation, Jira case ownership, Python detection and verified containment
 
@@ -358,12 +370,12 @@ This repo is the full index of my engineering projects, organised by discipline.
 | Domain | Technologies |
 |--------|-------------|
 | Cloud | AWS · Azure |
-| Security | Microsoft Sentinel · Splunk · Elastic · CrowdStrike Falcon · Sysmon · Sigma · AWS GuardDuty · Microsoft Entra ID · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
+| Security | Microsoft Sentinel · Splunk · Cortex XSIAM · AWS CloudTrail · Elastic · CrowdStrike Falcon · Sysmon · Sigma · AWS GuardDuty · Microsoft Entra ID · OPA Gatekeeper · Trivy · Falco · MITRE ATT&CK · Azure Key Vault |
 | IaC | Terraform · Ansible |
 | Containers | Docker · Docker Compose · Docker Swarm |
 | Orchestration | Kubernetes |
 | CI/CD | Jenkins · Python Pipelines |
-| Languages | Python · KQL · SPL · PowerShell · HCL · YAML · Bash |
+| Languages | Python · KQL · SPL · XQL · jq · PowerShell · HCL · YAML · Bash |
 
 ---
 
