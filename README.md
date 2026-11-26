@@ -224,6 +224,13 @@ This repo is the full index of my engineering projects, organised by discipline.
 
 ## Kubernetes & Containers
 
+### [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation)
+> Spring Boot API with a hardened container image (JRE-only base, non-root user) deployed to Kubernetes behind a LoadBalancer
+
+- **Stack:** Kubernetes · Docker · Spring Boot · Maven · Container Security
+
+---
+
 ### [kubernetes-rolling-deployment-demo](https://github.com/seyifalode-cmd/kubernetes-rolling-deployment-demo)
 > Zero-downtime rolling deployments on Kubernetes with health checks and rollback
 
@@ -274,6 +281,13 @@ This repo is the full index of my engineering projects, organised by discipline.
 ---
 
 ## CI/CD & Jenkins
+
+### [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library)
+> Jenkins Shared Library in Groovy that prints a standardised build report in any pipeline
+
+- **Stack:** Jenkins · Groovy · Jenkins Shared Libraries
+
+---
 
 ### [jenkins-ci-cd-springboot-docker](https://github.com/seyifalode-cmd/jenkins-ci-cd-springboot-docker)
 > Full Jenkins CI/CD pipeline for building and deploying a Spring Boot Docker application
