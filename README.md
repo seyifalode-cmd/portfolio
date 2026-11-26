@@ -2,7 +2,7 @@
 
 **Oluwaseyi Michael Falode** · Cybersecurity Engineer · SOC · Detection Engineering · Incident Response · Cloud Security · Toronto, ON · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651)
 
-This repo is the full index of my projects, led by SOC investigation, detection engineering, incident response and cloud security on AWS and Azure. Infrastructure and DevOps projects that underpin that work are grouped at the end. Every project is hands-on, not a tutorial.
+This repo is the full index of my projects, covering SOC investigation, incident response, detection engineering and cloud security on AWS and Azure, plus the cloud infrastructure and DevOps projects behind them. Every project is hands-on, not a tutorial.
 
 ---
 
@@ -51,6 +51,28 @@ This repo is the full index of my projects, led by SOC investigation, detection 
 
 ---
 
+## Incident Response
+
+### [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook)
+> End-to-end cloud incident response playbook — Wiz Toxic Combination detection (S3 exposure + Log4Shell + IAM privilege escalation) with Palo Alto Cortex XDR automated containment on AWS
+
+- Detected a 9.8/10 CRITICAL Toxic Combination: public S3 bucket + CVE-2021-44228 (Log4Shell) + AdministratorAccess IAM role
+- Mapped full attack path from public internet to AWS account compromise using MITRE ATT&CK Cloud Matrix
+- Documented 5-phase IR procedure: Detection → Containment (T+9 min) → Investigation → Eradication → Recovery
+- Confirmed near-miss: no data exfiltration completed — 847,000 customer records protected
+- **Stack:** Wiz CNAPP · Palo Alto Cortex XDR · XSOAR · AWS · MITRE ATT&CK Cloud · CIS AWS Benchmark
+
+---
+
+### [soar-playbooks](https://github.com/seyifalode-cmd/soar-playbooks)
+> Vendor-neutral SOAR playbooks with Python enrichment and human approval gates
+
+- Phishing, suspicious login, malware/endpoint isolation and cloud misconfiguration playbooks with flow diagrams
+- VirusTotal, MISP and IP geolocation enrichment scripts
+- **Stack:** SOAR · Python · MITRE ATT&CK
+
+---
+
 ## Detection Engineering & Cloud Security
 
 ### [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab)
@@ -78,15 +100,6 @@ This repo is the full index of my projects, led by SOC investigation, detection 
 - Rules span credential access, initial access, lateral movement, exfiltration, persistence, defense evasion and impact
 - Every push is validated in GitHub Actions (required fields, unique UUIDs, ATT&CK tags, all three translations present)
 - **Stack:** Sigma · Splunk SPL · Sentinel KQL · Elastic · GitHub Actions
-
----
-
-### [soar-playbooks](https://github.com/seyifalode-cmd/soar-playbooks)
-> Vendor-neutral SOAR playbooks with Python enrichment and human approval gates
-
-- Phishing, suspicious login, malware/endpoint isolation and cloud misconfiguration playbooks with flow diagrams
-- VirusTotal, MISP and IP geolocation enrichment scripts
-- **Stack:** SOAR · Python · MITRE ATT&CK
 
 ---
 
@@ -142,17 +155,6 @@ This repo is the full index of my projects, led by SOC investigation, detection 
 
 ---
 
-### [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook)
-> End-to-end cloud incident response playbook — Wiz Toxic Combination detection (S3 exposure + Log4Shell + IAM privilege escalation) with Palo Alto Cortex XDR automated containment on AWS
-
-- Detected a 9.8/10 CRITICAL Toxic Combination: public S3 bucket + CVE-2021-44228 (Log4Shell) + AdministratorAccess IAM role
-- Mapped full attack path from public internet to AWS account compromise using MITRE ATT&CK Cloud Matrix
-- Documented 5-phase IR procedure: Detection → Containment (T+9 min) → Investigation → Eradication → Recovery
-- Confirmed near-miss: no data exfiltration completed — 847,000 customer records protected
-- **Stack:** Wiz CNAPP · Palo Alto Cortex XDR · XSOAR · AWS · MITRE ATT&CK Cloud · CIS AWS Benchmark
-
----
-
 ### [splunk-soc-monitoring-lab](https://github.com/seyifalode-cmd/splunk-soc-monitoring-lab)
 > SOC monitoring environment in Splunk Enterprise — SPL queries, saved reports, a scheduled alert and a six-panel dashboard
 
@@ -171,9 +173,9 @@ This repo is the full index of my projects, led by SOC investigation, detection 
 
 ---
 
-## Infrastructure & DevOps Foundations
+## Cloud Infrastructure & DevOps
 
-Projects that built the cloud, container and automation skills my security work relies on.
+AWS and Azure infrastructure, containers and automation: the cloud engineering foundation behind my security work.
 
 ### Cloud Infrastructure — AWS & Azure
 
