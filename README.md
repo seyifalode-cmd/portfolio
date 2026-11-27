@@ -75,6 +75,17 @@ This repo is the full index of my projects, covering SOC investigation, incident
 
 ## Detection Engineering & Cloud Security
 
+### [waf-web-attack-detection-lab](https://github.com/seyifalode-cmd/waf-web-attack-detection-lab)
+> One web target behind two doors — ModSecurity (OWASP CRS) vs an unguarded app — showing what a WAF catches, what it misses, and how to find the rest in the logs
+
+- Sent identical attacks to both doors: the WAF blocked SQL injection and a login bypass (`403`) that the unguarded door let through (`200` + an admin token)
+- Showed the WAF miss a 50-password brute force (all `401`, none blocked) because each request looked normal — the attack is the rate, not the content
+- Detected the brute force from the access log as a per-minute failed-login spike (MITRE T1110), then cut it with an nginx rate limit: 44 of 50 blocked with `429`
+- Caught and documented a WAF false positive (CRS rule 949110 blocking the site's own `/socket.io/` traffic) and the narrow fix
+- **Stack:** ModSecurity · OWASP Core Rule Set · OWASP Juice Shop · nginx · Docker · Bash · MITRE ATT&CK
+
+---
+
 ### [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab)
 > Detection engineering lab around a malware-free, identity-focused intrusion
 
