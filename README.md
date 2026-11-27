@@ -75,6 +75,17 @@ This repo is the full index of my projects, covering SOC investigation, incident
 
 ## Detection Engineering & Cloud Security
 
+### [siem-detection-noise-ranker](https://github.com/seyifalode-cmd/siem-detection-noise-ranker)
+> A standard-library Python tool that ranks noisy SIEM detection rules by false-positive rate and names safe tuning candidates — a detection review meeting in a script
+
+- Turns "that rule is noisy" into evidence: ranks every rule by false-positive rate, true positives, average time-to-close and busiest host, from a CSV of past alerts
+- On 400 synthetic, seeded, reproducible alerts, the three rules deliberately made noisy (89%, 86%, 84% false) surface at the top on their own — the tool discovers the noise
+- Names tuning candidates with a concrete action (exclude the verified source on the busiest host, or raise the threshold) and a three-month review date
+- Guards against the obvious flaw — a 2-alert, 100%-false rule floating to the top — with an adjustable volume floor, proven by 14 offline validation checks
+- **Stack:** Python (standard library) · Detection Engineering · SOC alert triage · MITRE ATT&CK
+
+---
+
 ### [waf-web-attack-detection-lab](https://github.com/seyifalode-cmd/waf-web-attack-detection-lab)
 > One web target behind two doors — ModSecurity (OWASP CRS) vs an unguarded app — showing what a WAF catches, what it misses, and how to find the rest in the logs
 
